@@ -22,7 +22,7 @@ Grok Build 桌面端本质是 Cursor 换皮应用（VS Code 内核），界面�
 ### 一键汉化
 
 ```bash
-git clone https://github.com/<你的用户名>/grok-build-zh-mac.git
+git clone https://github.com/Memory1999/grok-build-zh-mac.git
 cd grok-build-zh-mac
 chmod +x install.sh restore.sh
 ./install.sh
